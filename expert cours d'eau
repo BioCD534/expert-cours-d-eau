@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caractérisation des cours d’eau | Services professionnels</title>
+  <meta name="description" content="Services professionnels en caractérisation des cours d’eau et détermination du statut légal (cours d’eau vs fossé). Accompagnement réglementaire au Québec." />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #1f2933;
+      background-color: #f8fafc;
+    }
+    header {
+      background: linear-gradient(135deg, #14532d, #166534);
+      color: #ffffff;
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    section {
+      padding: 3rem 1.5rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      color: #14532d;
+      margin-bottom: 1rem;
+      font-size: 1.9rem;
+    }
+    .services, .reasons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 1.5rem;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #166534;
+    }
+    .cta {
+      background-color: #14532d;
+      color: #ffffff;
+      text-align: center;
+      padding: 3rem 1.5rem;
+    }
+    .cta h2 {
+      color: #ffffff;
+    }
+    .cta a {
+      display: inline-block;
+      margin-top: 1.5rem;
+      background-color: #22c55e;
+      color: #052e16;
+      padding: 0.9rem 1.8rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      background-color: #052e16;
+      color: #d1fae5;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Caractérisation des cours d’eau et statut légal</h1>
+  <p>Services professionnels spécialisés pour déterminer si un écoulement constitue un cours d’eau ou un fossé (route, mitoyen ou de drainage), conformément à la réglementation en vigueur au Québec.</p>
+</header>
+
+<section>
+  <h2>Mes services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Caractérisation terrain</h3>
+      <p>Analyse complète des écoulements présents sur un terrain : morphologie, hydrologie, végétation, traces d’écoulement et contexte d’aménagement.</p>
+    </div>
+    <div class="card">
+      <h3>Détermination du statut légal</h3>
+      <p>Évaluation rigoureuse afin de distinguer un <strong>cours d’eau</strong> d’un <strong>fossé de route, fossé mitoyen ou fossé de drainage</strong>, selon les critères reconnus.</p>
+    </div>
+    <div class="card">
+      <h3>Rapport professionnel</h3>
+      <p>Rédaction d’un rapport clair et documenté, incluant photos, analyse réglementaire et conclusion utilisable pour les démarches municipales ou ministérielles.</p>
+    </div>
+    <div class="card">
+      <h3>Accompagnement réglementaire</h3>
+      <p>Soutien dans vos échanges avec les municipalités, MRC, ministères ou autres intervenants concernés par la gestion des cours d’eau.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Pourquoi faire caractériser un cours d’eau?</h2>
+  <div class="reasons">
+    <div class="card">
+      <h3>Conformité légale</h3>
+      <p>Éviter des travaux non conformes à la Loi sur la qualité de l’environnement et aux règlements municipaux applicables.</p>
+    </div>
+    <div class="card">
+      <h3>Réduction des risques</h3>
+      <p>Limiter les risques de sanctions, d’arrêts de travaux ou de coûts imprévus liés à une mauvaise interprétation du statut d’un écoulement.</p>
+    </div>
+    <div class="card">
+      <h3>Décisions éclairées</h3>
+      <p>Obtenir une base technique solide pour planifier des travaux, un projet immobilier ou agricole.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>À qui s’adressent ces services?</h2>
+  <div class="services">
+    <div class="card">
+      <p>✔ Propriétaires fonciers</p>
+      <p>✔ Producteurs agricoles</p>
+      <p>✔ Promoteurs et entrepreneurs</p>
+      <p>✔ Municipalités et MRC</p>
+      <p>✔ Professionnels et consultants</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Besoin d’une caractérisation ou d’un avis professionnel?</h2>
+  <p>Contactez-moi pour discuter de votre situation et obtenir un service rigoureux, indépendant et adapté à votre réalité.</p>
+  <a href="mailto:info@votredomaine.ca">Me contacter</a>
+</section>
+
+<footer>
+  <p>© 2026 – Services professionnels en caractérisation des cours d’eau | Québec</p>
+</footer>
+
+</body>
+</html>
